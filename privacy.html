@@ -1,247 +1,103 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PicBuddy 图像工具 - 隐私政策 / Privacy Policy</title>
-
-  <style>
-    body {
-      max-width: 960px;
-      margin: 40px auto;
-      padding: 20px;
-      line-height: 1.8;
-      font-size: 16px;
-      color: #333;
-      font-family: Arial, sans-serif;
-    }
-
-    h1, h2 {
-      color: #111;
-    }
-
-    .nav {
-      margin-bottom: 30px;
-      font-size: 15px;
-    }
-
-    .nav a {
-      color: #0066cc;
-      text-decoration: none;
-      margin-right: 10px;
-    }
-
-    .highlight {
-      background: #fff8d6;
-      border-left: 4px solid #f0b400;
-      padding: 16px;
-      margin: 20px 0;
-      font-weight: bold;
-    }
-
-    code {
-      background: #f5f5f5;
-      padding: 2px 6px;
-      border-radius: 4px;
-    }
-
-    hr {
-      margin: 60px 0;
-      border: none;
-      border-top: 1px solid #ddd;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PicBuddy 隐私政策 / Privacy Policy</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.7; color: #222; }
+  h1 { font-size: 22px; } h2 { font-size: 16px; margin-top: 24px; }
+  .updated { color: #666; font-size: 14px; }
+  .lang-switch { text-align: right; margin-bottom: 8px; }
+  .lang-switch button { border: 1px solid #ccc; background: #fff; padding: 4px 14px; cursor: pointer; font-size: 14px; }
+  .lang-switch button:first-child { border-radius: 4px 0 0 4px; }
+  .lang-switch button:not(:first-child) { border-left: none; }
+  .lang-switch button:last-child { border-radius: 0 4px 4px 0; }
+  .lang-switch button.active { background: #222; color: #fff; border-color: #222; }
+  code { background: #f2f2f2; padding: 1px 5px; border-radius: 3px; }
+</style>
 </head>
-
 <body>
 
-<div class="nav">
-  <a href="#zh">中文</a> |
-  <a href="#en">English</a>
+<div class="lang-switch">
+  <button id="btn-zh" class="active" onclick="setLang('zh')">简体中文</button><button id="btn-tw" onclick="setLang('tw')">繁體中文</button><button id="btn-en" onclick="setLang('en')">English</button>
 </div>
 
-<!-- 中文 -->
-<div id="zh">
+<div id="lang-zh">
+  <h1>PicBuddy 隐私政策</h1>
+  <p class="updated">最后更新：2026-12-11</p>
+  <p><strong>所有图片处理均在本地浏览器完成，图片不会上传。</strong></p>
 
-<h1>图像工具 隐私政策</h1>
+  <h2>本地处理</h2>
+  <p>抠图、消除、扩图、裁剪、格式转换、证件照等全部功能在本地运行，AI 模型本地推理。图片不上传至任何服务器，结果仅存于您的设备。</p>
 
-<p>最后更新日期：2026-05-25</p>
+  <h2>匿名使用统计</h2>
+  <p>为改进质量，本扩展向开发者服务器（www.snaptools.cn）发送匿名统计：功能操作结果（功能、AI模型名称、成功/失败、耗时）、本地随机生成的匿名标识（clientId、sessionId）、扩展版本与浏览器/系统类型。不含图片、缩略图、文件名及任何可识别身份的信息，不用于广告或跟踪，不出售、不共享。</p>
 
-<p>
-欢迎使用“图像工具”浏览器扩展程序（以下简称“本扩展”）。
-我们非常重视用户隐私，并致力于保护您的个人信息安全。
-本隐私政策用于说明本扩展如何处理用户数据。
-</p>
+  <h2>模型下载</h2>
+  <p>首次使用 AI 功能时，从 Hugging Face、hf-mirror.com、ModelScope 下载模型并本地缓存。下载方会看到您的 IP 等常规网络信息；本扩展不向其发送图片或个人信息。</p>
 
-<div class="highlight">
-  所有图片处理均在用户本地浏览器中完成。<br />
-  本扩展不会上传、存储或共享用户图片文件。
+  <h2>权限</h2>
+  <p><code>storage</code>/<code>unlimitedStorage</code> 存配置与模型缓存；<code>activeTab</code>/<code>scripting</code> 读取您主动选中的页面图片；<code>contextMenus</code> 右键菜单入口；主机权限用于模型下载与匿名统计。权限不用于收集隐私或读取无关网页内容。</p>
+
+  <h2>其他</h2>
+  <p>不集成广告、第三方统计 SDK，不面向 13 岁以下儿童。政策更新将发布于本页。联系：shengjie.diao@gmail.com</p>
 </div>
 
-<h2>一、数据收集说明</h2>
+<div id="lang-tw" style="display:none">
+  <h1>PicBuddy 隱私政策</h1>
+  <p class="updated">最後更新：2026-12-11</p>
+  <p><strong>所有圖片處理均在本地瀏覽器完成，圖片不會上傳。</strong></p>
 
-<p>
-本扩展不会主动收集、存储、上传或共享任何用户个人信息。
-</p>
+  <h2>本地處理</h2>
+  <p>去背、消除、擴圖、裁剪、格式轉換、證件照等全部功能在本地運行，AI 模型本地推理。圖片不上傳至任何伺服器，結果僅存於您的裝置。</p>
 
-<p>
-本扩展提供的图片裁剪、图片格式转换等功能，
-均在用户本地浏览器环境中完成处理。
-</p>
+  <h2>匿名使用統計</h2>
+  <p>為改進品質，本擴充功能向開發者伺服器（www.snaptools.cn）發送匿名統計：功能操作結果（功能、AI模型名稱、成功/失敗、耗時）、本地隨機生成的匿名識別碼（clientId、sessionId）、擴充功能版本與瀏覽器/系統類型。不含圖片、縮圖、檔案名稱及任何可識別身分的資訊，不用於廣告或追蹤，不出售、不共享。</p>
 
-<p>
-用户选择的图片文件不会上传至开发者服务器或第三方服务器。
-</p>
+  <h2>模型下載</h2>
+  <p>首次使用 AI 功能時，從 Hugging Face、hf-mirror.com、ModelScope 下載模型並本地快取。下載方會看到您的 IP 等常規網路資訊；本擴充功能不向其發送圖片或個人資訊。</p>
 
-<h2>二、权限说明</h2>
+  <h2>權限</h2>
+  <p><code>storage</code>/<code>unlimitedStorage</code> 存設定與模型快取；<code>activeTab</code>/<code>scripting</code> 讀取您主動選取的頁面圖片；<code>contextMenus</code> 右鍵選單入口；主機權限用於模型下載與匿名統計。權限不用於收集隱私或讀取無關網頁內容。</p>
 
-<p>
-本扩展可能申请以下浏览器权限，仅用于实现对应功能：
-</p>
-
-<ul>
-  <li><code>storage</code>：用于保存用户本地配置。</li>
-  <li><code>activeTab</code>：用于访问当前活动页面（如功能需要）。</li>
-</ul>
-
-<p>
-上述权限不会用于收集用户隐私数据。
-</p>
-
-<h2>三、第三方服务</h2>
-
-<p>
-当前版本的本扩展不集成第三方广告、统计分析或用户行为跟踪服务。
-</p>
-
-<p>
-本扩展不会向第三方共享用户数据。
-</p>
-
-<h2>四、数据安全</h2>
-
-<p>
-由于所有图片处理均在本地完成，
-用户文件不会离开用户设备，因此不会上传至远程服务器。
-</p>
-
-<h2>五、儿童隐私</h2>
-
-<p>
-本扩展不面向 13 岁以下儿童提供服务，
-也不会主动收集儿童个人信息。
-</p>
-
-<h2>六、隐私政策更新</h2>
-
-<p>
-我们可能会根据产品功能调整或法律法规要求更新本隐私政策。
-更新后的内容将在本页面发布。
-</p>
-
-<h2>七、联系我们</h2>
-
-<p>
-如果您对本隐私政策有任何疑问，
-可通过以下方式联系开发者：
-</p>
-
-<p>
-邮箱：shengjie.diao@gmail.com
-</p>
-
+  <h2>其他</h2>
+  <p>不整合廣告、第三方統計 SDK，不面向 13 歲以下兒童。政策更新將發布於本頁。聯絡：shengjie.diao@gmail.com</p>
 </div>
 
-<hr />
+<div id="lang-en" style="display:none">
+  <h1>PicBuddy Privacy Policy</h1>
+  <p class="updated">Last updated: 2026-12-11</p>
+  <p><strong>All image processing happens locally in your browser. Your images are never uploaded.</strong></p>
 
-<!-- English -->
-<div id="en">
+  <h2>Local Processing</h2>
+  <p>Background removal, eraser, outpainting, cropping, format conversion, and ID photos all run locally, with AI models executing on your device. Images are never sent to any server; results stay on your device.</p>
 
-<h1>PicBuddy Image Tools Privacy Policy</h1>
+  <h2>Anonymous Usage Statistics</h2>
+  <p>To improve quality, the Extension sends anonymous statistics to the developer's server (www.snaptools.cn): feature operation results (feature, AI model name, success/failure, duration), randomly generated anonymous identifiers (clientId, sessionId), and extension version / browser / OS type. No images, thumbnails, file names, or personally identifying information is included. Statistics are never used for advertising or tracking, and are never sold or shared.</p>
 
-<p>Last Updated: 2026-05-25</p>
+  <h2>Model Downloads</h2>
+  <p>On first use of AI features, models are downloaded from Hugging Face, hf-mirror.com, and ModelScope, then cached locally. Those services will see standard network information such as your IP address; the Extension sends them no images or personal information.</p>
 
-<p>
-Welcome to the "Image Tools" browser extension ("the Extension").
-We respect your privacy and are committed to protecting your personal information.
-This Privacy Policy explains how the Extension handles user data.
-</p>
+  <h2>Permissions</h2>
+  <p><code>storage</code>/<code>unlimitedStorage</code> for settings and model cache; <code>activeTab</code>/<code>scripting</code> to read an image you select on the page; <code>contextMenus</code> for right-click entries; host permissions for model downloads and anonymous statistics. Permissions are not used to collect personal information or read unrelated web content.</p>
 
-<div class="highlight">
-  All image processing is performed locally within the user's browser.<br />
-  The Extension does NOT upload, store, or share user image files.
+  <h2>Other</h2>
+  <p>No advertising or third-party analytics SDKs. Not intended for children under 13. Policy updates will be posted on this page. Contact: shengjie.diao@gmail.com</p>
 </div>
 
-<h2>1. Data Collection</h2>
-
-<p>
-The Extension does not collect, store, upload, or share any personal user data.
-</p>
-
-<p>
-All image processing features, including image cropping, format conversion, are performed locally within the user's browser environment.
-</p>
-
-<p>
-Selected image files are never uploaded to developer servers or third-party servers.
-</p>
-
-<h2>2. Permissions</h2>
-
-<p>
-The Extension may request the following browser permissions solely for functional purposes:
-</p>
-
-<ul>
-  <li><code>storage</code>: Used to save local user settings.</li>
-  <li><code>activeTab</code>: Used to access the currently active tab when required.</li>
-</ul>
-
-<p>
-These permissions are not used to collect personal information.
-</p>
-
-<h2>3. Third-Party Services</h2>
-
-<p>
-The current version of the Extension does not include third-party advertising, analytics, or user tracking services.
-</p>
-
-<p>
-No user data is shared with third parties.
-</p>
-
-<h2>4. Data Security</h2>
-
-<p>
-All image processing is performed locally on the user's device.
-Files never leave the user's browser environment and are not uploaded to remote servers.
-</p>
-
-<h2>5. Children's Privacy</h2>
-
-<p>
-The Extension is not intended for children under the age of 13 and does not knowingly collect personal information from children.
-</p>
-
-<h2>6. Policy Updates</h2>
-
-<p>
-We may update this Privacy Policy from time to time.
-Any updates will be posted on this page.
-</p>
-
-<h2>7. Contact</h2>
-
-<p>
-If you have any questions regarding this Privacy Policy, please contact:
-</p>
-
-<p>
-Email: shengjie.diao@gmail.com
-</p>
-
-</div>
+<script>
+function setLang(lang) {
+  ['zh', 'tw', 'en'].forEach(function (l) {
+    document.getElementById('lang-' + l).style.display = lang === l ? '' : 'none';
+    document.getElementById('btn-' + l).classList.toggle('active', lang === l);
+  });
+  document.documentElement.lang = { zh: 'zh-CN', tw: 'zh-TW', en: 'en' }[lang];
+}
+var nav = navigator.language || '';
+if (/^zh-(TW|HK|MO)/i.test(nav)) setLang('tw');
+else if (!nav.startsWith('zh')) setLang('en');
+</script>
 
 </body>
 </html>
