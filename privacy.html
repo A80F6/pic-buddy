@@ -15,6 +15,7 @@
   .lang-switch button:last-child { border-radius: 0 4px 4px 0; }
   .lang-switch button.active { background: #222; color: #fff; border-color: #222; }
   code { background: #f2f2f2; padding: 1px 5px; border-radius: 3px; }
+  .highlight { background: #eef6ff; border-left: 4px solid #1a73e8; padding: 14px 18px; margin: 20px 0; font-size: 17px; font-weight: 600; line-height: 1.6; }
 </style>
 </head>
 <body>
@@ -26,10 +27,10 @@
 <div id="lang-zh">
   <h1>PicBuddy 隐私政策</h1>
   <p class="updated">最后更新：2026-12-11</p>
-  <p><strong>所有图片处理均在本地浏览器完成，图片不会上传。</strong></p>
+  <div class="highlight">所有图片处理均在用户本地浏览器中完成。<br>本扩展不会上传、存储或共享用户图片文件。</div>
 
   <h2>本地处理</h2>
-  <p>抠图、消除、扩图、裁剪、格式转换、证件照等全部功能在本地运行，AI 模型本地推理。图片不上传至任何服务器，结果仅存于您的设备。</p>
+  <p>本扩展不会主动收集、存储、上传或共享任何用户个人信息。本扩展提供的抠图、消除、扩图、裁剪、格式转换、证件照等功能，均在用户本地浏览器环境中完成处理，AI 模型本地推理。用户选择的图片文件不会上传至开发者服务器或第三方服务器，结果仅存于您的设备。</p>
 
   <h2>匿名使用统计</h2>
   <p>为改进质量，本扩展向开发者服务器（www.snaptools.cn）发送匿名统计：功能操作结果（功能、AI模型名称、成功/失败、耗时）、本地随机生成的匿名标识（clientId、sessionId）、扩展版本与浏览器/系统类型。不含图片、缩略图、文件名及任何可识别身份的信息，不用于广告或跟踪，不出售、不共享。</p>
@@ -40,17 +41,23 @@
   <h2>权限</h2>
   <p><code>storage</code>/<code>unlimitedStorage</code> 存配置与模型缓存；<code>activeTab</code>/<code>scripting</code> 读取您主动选中的页面图片；<code>contextMenus</code> 右键菜单入口；主机权限用于模型下载与匿名统计。权限不用于收集隐私或读取无关网页内容。</p>
 
-  <h2>其他</h2>
-  <p>不集成广告、第三方统计 SDK，不面向 13 岁以下儿童。政策更新将发布于本页。联系：shengjie.diao@gmail.com</p>
+  <h2>第三方服务</h2>
+  <p>除模型下载来源外，本扩展不集成第三方广告、统计分析或用户行为跟踪服务，不向第三方出售或共享用户数据。</p>
+
+  <h2>儿童隐私</h2>
+  <p>本扩展不面向 13 岁以下儿童提供服务，也不会主动收集儿童个人信息。</p>
+
+  <h2>联系我们</h2>
+  <p>如对本隐私政策有疑问，请联系开发者：shengjie.diao@gmail.com。政策更新将发布于本页。</p>
 </div>
 
 <div id="lang-tw" style="display:none">
   <h1>PicBuddy 隱私政策</h1>
   <p class="updated">最後更新：2026-12-11</p>
-  <p><strong>所有圖片處理均在本地瀏覽器完成，圖片不會上傳。</strong></p>
+  <div class="highlight">所有圖片處理均在使用者本地瀏覽器中完成。<br>本擴充功能不會上傳、儲存或共享使用者圖片檔案。</div>
 
   <h2>本地處理</h2>
-  <p>去背、消除、擴圖、裁剪、格式轉換、證件照等全部功能在本地運行，AI 模型本地推理。圖片不上傳至任何伺服器，結果僅存於您的裝置。</p>
+  <p>本擴充功能不會主動收集、儲存、上傳或共享任何使用者個人資訊。本擴充功能提供的去背、消除、擴圖、裁剪、格式轉換、證件照等功能，均在使用者本地瀏覽器環境中完成處理，AI 模型本地推理。使用者選取的圖片檔案不會上傳至開發者伺服器或第三方伺服器，結果僅存於您的裝置。</p>
 
   <h2>匿名使用統計</h2>
   <p>為改進品質，本擴充功能向開發者伺服器（www.snaptools.cn）發送匿名統計：功能操作結果（功能、AI模型名稱、成功/失敗、耗時）、本地隨機生成的匿名識別碼（clientId、sessionId）、擴充功能版本與瀏覽器/系統類型。不含圖片、縮圖、檔案名稱及任何可識別身分的資訊，不用於廣告或追蹤，不出售、不共享。</p>
@@ -61,17 +68,23 @@
   <h2>權限</h2>
   <p><code>storage</code>/<code>unlimitedStorage</code> 存設定與模型快取；<code>activeTab</code>/<code>scripting</code> 讀取您主動選取的頁面圖片；<code>contextMenus</code> 右鍵選單入口；主機權限用於模型下載與匿名統計。權限不用於收集隱私或讀取無關網頁內容。</p>
 
-  <h2>其他</h2>
-  <p>不整合廣告、第三方統計 SDK，不面向 13 歲以下兒童。政策更新將發布於本頁。聯絡：shengjie.diao@gmail.com</p>
+  <h2>第三方服務</h2>
+  <p>除模型下載來源外，本擴充功能不整合第三方廣告、統計分析或使用者行為追蹤服務，不向第三方出售或共享使用者資料。</p>
+
+  <h2>兒童隱私</h2>
+  <p>本擴充功能不面向 13 歲以下兒童提供服務，也不會主動收集兒童個人資訊。</p>
+
+  <h2>聯絡我們</h2>
+  <p>如對本隱私政策有疑問，請聯絡開發者：shengjie.diao@gmail.com。政策更新將發布於本頁。</p>
 </div>
 
 <div id="lang-en" style="display:none">
   <h1>PicBuddy Privacy Policy</h1>
   <p class="updated">Last updated: 2026-12-11</p>
-  <p><strong>All image processing happens locally in your browser. Your images are never uploaded.</strong></p>
+  <div class="highlight">All image processing is performed locally in your browser.<br>The Extension does NOT upload, store, or share your image files.</div>
 
   <h2>Local Processing</h2>
-  <p>Background removal, eraser, outpainting, cropping, format conversion, and ID photos all run locally, with AI models executing on your device. Images are never sent to any server; results stay on your device.</p>
+  <p>The Extension does not actively collect, store, upload, or share any personal information. All features — background removal, eraser, outpainting, cropping, format conversion, and ID photos — are processed locally in your browser, with AI models executing on your device. Image files you select are never uploaded to the developer's servers or any third-party server; results stay on your device.</p>
 
   <h2>Anonymous Usage Statistics</h2>
   <p>To improve quality, the Extension sends anonymous statistics to the developer's server (www.snaptools.cn): feature operation results (feature, AI model name, success/failure, duration), randomly generated anonymous identifiers (clientId, sessionId), and extension version / browser / OS type. No images, thumbnails, file names, or personally identifying information is included. Statistics are never used for advertising or tracking, and are never sold or shared.</p>
@@ -82,8 +95,14 @@
   <h2>Permissions</h2>
   <p><code>storage</code>/<code>unlimitedStorage</code> for settings and model cache; <code>activeTab</code>/<code>scripting</code> to read an image you select on the page; <code>contextMenus</code> for right-click entries; host permissions for model downloads and anonymous statistics. Permissions are not used to collect personal information or read unrelated web content.</p>
 
-  <h2>Other</h2>
-  <p>No advertising or third-party analytics SDKs. Not intended for children under 13. Policy updates will be posted on this page. Contact: shengjie.diao@gmail.com</p>
+  <h2>Third-Party Services</h2>
+  <p>Other than the model download sources, the Extension includes no third-party advertising, analytics, or user-tracking services, and does not sell or share user data with third parties.</p>
+
+  <h2>Children's Privacy</h2>
+  <p>The Extension is not intended for children under the age of 13 and does not knowingly collect personal information from children.</p>
+
+  <h2>Contact Us</h2>
+  <p>If you have any questions about this Privacy Policy, please contact the developer: shengjie.diao@gmail.com. Policy updates will be posted on this page.</p>
 </div>
 
 <script>
